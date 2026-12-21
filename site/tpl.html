@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Catálogo · JH Personalizados · São Luís</title>
+<meta name="description" content="Presentes personalizados em São Luís-MA: canecas, kits, garrafas, lembrancinhas e gravação a laser. Peça pelo WhatsApp.">
+<meta property="og:title" content="Catálogo JH Personalizados">
+<meta property="og:description" content="Presentes personalizados do seu jeito. Escolha e peça pelo WhatsApp.">
+<meta property="og:image" content="img/logo.webp">
+<meta name="theme-color" content="#13507a">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#123a57;--blue:#13507a;--sky:#3fb3cc;--paper:#fbf8f2;--card:#fff;--orange:#f39a4d;--pink:#f07aa6;--green:#7cbf86;--yellow:#f5d24b;--muted:#5d7385;--line:#e6e0d4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#d9d1c2 1px,transparent 1px);background-size:18px 18px;z-index:-1}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+/* topo */
+header.hero{position:relative;padding:28px 0 26px;overflow:hidden}
+.splash{position:absolute;height:auto;aspect-ratio:1;pointer-events:none;opacity:.9;animation:float 9s ease-in-out infinite}
+.splash.s1{width:220px;top:-40px;right:-50px;color:var(--orange)}
+.splash.s2{width:150px;top:120px;right:140px;color:var(--pink);animation-delay:-3s;opacity:.55}
+.splash.s3{width:190px;bottom:-70px;left:-60px;color:var(--green);animation-delay:-5s;opacity:.6}
+.splash.s4{width:90px;top:30px;left:46%;color:var(--yellow);animation-delay:-2s;opacity:.8}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(8deg)}}
+.brand{display:flex;align-items:center;gap:14px;position:relative}
+.brand img{width:74px;height:74px;border-radius:50%;box-shadow:0 6px 18px rgba(19,80,122,.18);background:#fff}
+.brand small{display:block;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.brand b{font-family:Fraunces,serif;font-size:22px;color:var(--blue)}
+h1{font-family:Fraunces,serif;font-weight:800;font-size:clamp(34px,7vw,64px);line-height:1.02;margin:26px 0 12px;max-width:760px;position:relative;letter-spacing:-.02em}
+h1 em{font-style:italic;font-weight:600;color:var(--blue);background:linear-gradient(transparent 62%,rgba(245,210,75,.65) 62%);padding:0 4px}
+.lead{font-size:18px;color:var(--muted);max-width:560px;position:relative;line-height:1.5}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;position:relative}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:800 15px Nunito,sans-serif;text-decoration:none;border-radius:999px;padding:13px 20px;transition:transform .15s,box-shadow .15s}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:#1fa855;color:#fff;box-shadow:0 6px 0 #14803f}
+.btn.wa:hover{transform:translateY(-2px);box-shadow:0 8px 0 #14803f}
+.btn.ghost{background:#fff;color:var(--blue);box-shadow:inset 0 0 0 2px var(--blue)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;position:relative}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--muted)}
+.pill svg{width:16px;height:16px;color:var(--blue)}
+/* natal */
+.xmas{margin:6px 0 4px;background:var(--blue);color:#fff;border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center;position:relative;overflow:hidden}
+.xmas:after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.08)}
+.xmas .ic{font-size:30px}
+.xmas b{font-family:Fraunces,serif;font-size:19px;display:block}
+.xmas span{opacity:.85;font-size:14px}
+.xmas button{margin-left:auto;background:var(--yellow);color:var(--ink);border:0;border-radius:999px;padding:10px 16px;font:900 14px Nunito,system-ui,sans-serif;cursor:pointer;white-space:nowrap;position:relative;z-index:1}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0}
+.search{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:0 12px;transition:border-color .2s}
+.search:focus-within{border-color:var(--sky)}
+.search svg{width:18px;height:18px;color:var(--muted);flex:none}
+.search input{border:0;outline:0;font:700 16px Nunito,system-ui,sans-serif;padding:11px 0;width:100%;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:7px;border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font:800 14px Nunito,system-ui,sans-serif;color:var(--muted);cursor:pointer;transition:.15s}
+.chip i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip small{opacity:.6;font-weight:700}
+/* grade */
+main{padding:22px 0 120px}
+.sec{margin:26px 0 12px;display:flex;align-items:baseline;gap:10px}
+.sec h2{font-family:Fraunces,serif;font-size:26px;letter-spacing:-.01em}
+.sec span{color:var(--muted);font-weight:700;font-size:14px}
+.sec:before{content:"";width:14px;height:14px;border-radius:4px;background:var(--c);transform:rotate(12deg);flex:none;align-self:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+@media(min-width:720px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}}
+.card{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;opacity:0;transform:translateY(14px)}
+.card.in{opacity:1;transform:none;transition:opacity .45s,transform .45s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 30px rgba(18,58,87,.12)}
+.ph{position:relative;aspect-ratio:1;background:#f1ece3;cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tag{position:absolute;left:10px;bottom:10px;background:var(--yellow);color:var(--ink);font:900 15px Nunito,system-ui,sans-serif;padding:6px 10px;border-radius:10px;transform:rotate(-3deg);box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.tag small{font-size:11px;font-weight:800}
+.badge{position:absolute;right:10px;top:10px;background:#fff;color:var(--blue);font:800 11px Nunito,system-ui,sans-serif;padding:5px 8px;border-radius:999px;letter-spacing:.02em}
+.bd{padding:12px 13px 13px;display:flex;flex-direction:column;gap:6px;flex:1}
+.bd h3{font-size:15.5px;line-height:1.25;font-weight:900}
+.bd p{font-size:13px;color:var(--muted);line-height:1.4;flex:1}
+.ask{margin-top:6px;display:flex;align-items:center;justify-content:center;gap:6px;background:#eaf7ef;color:#127a3c;text-decoration:none;font:900 13.5px Nunito,system-ui,sans-serif;padding:10px;border-radius:12px;transition:.15s}
+.ask:hover{background:#1fa855;color:#fff}
+.ask svg{width:16px;height:16px}
+.empty{text-align:center;color:var(--muted);padding:50px 0;font-weight:700}
+/* infos */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:40px}
+.box{background:#fff;border-radius:18px;border:1px solid var(--line);padding:18px;position:relative}
+.box .ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff;margin-bottom:10px}
+.box .ico svg{width:24px;height:24px}
+.box h4{font-family:Fraunces,serif;font-size:19px;margin-bottom:6px}
+.box p,.box li{font-size:14px;color:var(--muted);line-height:1.5}
+.box ul{list-style:none}
+.box li:before{content:"• ";color:var(--c);font-weight:900}
+.custom{margin-top:16px;background:linear-gradient(120deg,#13507a,#1f7aa6);color:#fff;border-radius:22px;padding:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.custom h4{font-family:Fraunces,serif;font-size:23px}
+.custom p{opacity:.85;font-size:14.5px;max-width:560px;margin-top:4px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 40px}
+footer b{color:var(--blue)}
+/* flutuante */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:30;width:60px;height:60px;border-radius:50%;background:#1fa855;color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(31,168,85,.45);animation:pop .6s 1s both}
+.fab svg{width:30px;height:30px}
+.fab:after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid #1fa855;animation:ring 2.4s infinite}
+@keyframes ring{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+/* zoom */
+.zoom{position:fixed;inset:0;background:rgba(10,30,45,.86);z-index:50;display:none;place-items:center;padding:20px}
+.zoom.on{display:grid}
+.zoom figure{max-width:560px;width:100%;background:#fff;border-radius:20px;overflow:hidden}
+.zoom img{width:100%;display:block}
+.zoom figcaption{padding:14px 16px 16px}
+.zoom figcaption b{font-size:17px;display:block}
+.zoom figcaption span{color:var(--muted);font-size:14px}
+.zoom .x{position:absolute;top:14px;right:16px;background:#fff;border:0;border-radius:50%;width:40px;height:40px;font-size:22px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="blob" viewBox="0 0 200 200"><path fill="currentColor" d="M100 22c12 0 14 16 25 18s22-12 31-4-3 22 3 32 24 8 25 21-17 15-19 27 13 23 4 32-23-2-33 4-10 25-23 26-14-17-26-19-21 13-30 5 1-22-6-31-26-6-28-19 15-17 15-29-16-20-8-29 23 1 32-6 8-29 22-29z"/><circle fill="currentColor" cx="178" cy="40" r="9"/><circle fill="currentColor" cx="20" cy="150" r="6"/><circle fill="currentColor" cx="160" cy="178" r="5"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3s-.8.8-.8 2 .8 2.3 1 2.5 1.6 2.5 4 3.5c1.5.6 2 .7 2.8.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.5-.3z"/></symbol>
+ <symbol id="i-cup" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 8h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8zM16 10h1.5a2.5 2.5 0 0 1 0 5H16M8 3c0 1.2 1 1.4 1 2.6M12 3c0 1.2 1 1.4 1 2.6"/></symbol>
+ <symbol id="i-gift" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9S10.5 4 8 4a2.5 2.5 0 0 0 0 5M12 9s1.5-5 4-5a2.5 2.5 0 0 1 0 5"/></symbol>
+ <symbol id="i-bottle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 2h4v3l1.5 2V21a1 1 0 0 1-1 1h-5a1 1 0 0 1-1-1V7L10 5zM8.5 11h7"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></symbol>
+ <symbol id="i-pen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m15 4 5 5L9 20H4v-5zM13 6l5 5"/></symbol>
+ <symbol id="i-shirt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M8 3 3 6l2 5 2-1v11h10V10l2 1 2-5-5-3a4 4 0 0 1-8 0z"/></symbol>
+ <symbol id="i-pay" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M3 7h18v12H3zM3 11h18M7 15h4"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-moto" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-3-7H8M14 6h3l3 8"/></g></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="hero">
+ <svg class="splash s1"><use href="#blob"/></svg><svg class="splash s2"><use href="#blob"/></svg><svg class="splash s3"><use href="#blob"/></svg><svg class="splash s4"><use href="#blob"/></svg>
+ <div class="wrap">
+  <div class="brand"><img src="img/logo.webp" alt="Logo JH Personalizados"><div><small>Catálogo · São Luís-MA</small><b>JH Personalizados</b></div></div>
+  <h1>Presentes com o <em>seu jeito</em>, feitos à mão aqui em São Luís.</h1>
+  <p class="lead">Escolha o produto, toque em <b>Pedir no WhatsApp</b> e a gente cria a arte com você: nome, foto, frase ou tema.</p>
+  <div class="hero-cta">
+   <a class="btn wa" id="heroWa" href="#"><svg width="20" height="20"><use href="#wa"/></svg>Falar no WhatsApp</a>
+   <a class="btn ghost" href="#produtos">Ver produtos ↓</a>
+  </div>
+  <div class="pills">
+   <span class="pill"><svg><use href="#i-pay"/></svg>Pix ou cartão</span>
+   <span class="pill"><svg><use href="#i-clock"/></svg>Produção em até 8 dias úteis</span>
+   <span class="pill"><svg><use href="#i-moto"/></svg>Retirada ou entrega por Uber Moto</span>
+  </div>
+ </div>
+</header>
+
+<div class="wrap" id="xmasWrap"></div>
+
+<div class="bar" id="produtos">
+ <div class="wrap">
+  <label class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="Buscar: caneca, kit, garrafa, chaveiro…" autocomplete="off"></label>
+  <div class="chips" id="chips"></div>
+ </div>
+</div>
+
+<main class="wrap">
+ <div id="list"></div>
+
+ <div class="custom">
+  <div><h4>Não achou o que procura? A gente faz sob encomenda.</h4>
+  <p>Troféus, medalhas, lembrancinhas de aniversário, chá de bebê, casamento, brindes com a sua marca e muito mais. Manda a ideia que a gente monta o orçamento.</p></div>
+  <a class="btn wa" id="customWa" href="#"><svg width="20" height="20"><use href="#wa"/></svg>Pedir orçamento</a>
+ </div>
+
+ <div class="info">
+  <div class="box" style="--c:var(--sky)"><div class="ico"><svg><use href="#i-pay"/></svg></div><h4>Pagamento</h4><ul><li>Pix ou cartão</li><li>50% no pedido e 50% no dia da entrega, antes do envio</li><li>Pedidos urgentes e entregas no mesmo dia: pagamento integral</li></ul></div>
+  <div class="box" style="--c:var(--orange)"><div class="ico"><svg><use href="#i-clock"/></svg></div><h4>Prazo e horário</h4><ul><li>Produção em até 8 dias úteis</li><li>Épocas especiais: até 3 dias úteis</li><li>Atendimento: seg a sex, 8h às 17h · sáb, 8h às 12h</li></ul></div>
+  <div class="box" style="--c:var(--green)"><div class="ico"><svg><use href="#i-moto"/></svg></div><h4>Entrega</h4><ul><li>Retirada combinada</li><li>Ou entrega por Uber Moto (frete pago pelo cliente)</li></ul></div>
+ </div>
+</main>
+
+<footer class="wrap"><b>JH Personalizados</b> · São Luís-MA · WhatsApp (98) 98453-9349 · Instagram <a href="https://instagram.com/jhpersonalizadoslz">@jhpersonalizadoslz</a><br>Preços sujeitos a alteração. As fotos mostram exemplos de artes já feitas.</footer>
+
+<a class="fab" id="fab" href="#" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="zoom" id="zoom"><button class="x" aria-label="Fechar">×</button><figure><img id="zImg" alt=""><figcaption><b id="zT"></b><span id="zD"></span></figcaption></figure></div>
+
+<script>
+const ITEMS=__ITEMS__;
+const PHONE='5598984539349';
+const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const CATS=[['Kits e cestas para presentear','Kits e cestas','i-gift','var(--pink)'],['Canecas, copos e taças','Canecas e copos','i-cup','var(--sky)'],['Garrafas e térmicos','Garrafas e térmicos','i-bottle','var(--green)'],['Camisetas, fotos e Natal','Camisetas, fotos e Natal','i-shirt','var(--orange)'],['Lembrancinhas e brindes','Lembrancinhas e brindes','i-star','var(--yellow)'],['Papelaria, escritório e gravação a laser','Papelaria e laser','i-pen','#8d84b5']];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let cat='all',q='';
+document.getElementById('heroWa').href=document.getElementById('fab').href=wa('Olá! Vi o catálogo da JH Personalizados e quero fazer um pedido.');
+document.getElementById('customWa').href=wa('Olá! Vi o catálogo e quero um orçamento sob encomenda: ');
+// Natal até 31/12
+const now=new Date();
+if(now<new Date('2027-01-01T00:00:00-03:00')){const n=ITEMS.filter(i=>/natal|panetone|chocottone/i.test(i.n+i.d)).length;document.getElementById('xmasWrap').innerHTML=`<div class="xmas"><span class="ic">🎄</span><div><b>Presentes de Natal</b><span>${n} opções com caneca, panetone e chocolate</span></div><button id="xm">Ver Natal</button></div>`;document.getElementById('xm').onclick=()=>{document.getElementById('q').value='natal';q='natal';cat='all';render();document.getElementById('produtos').scrollIntoView()}}
+function priceTag(i){const un=/a partir de \d+ unidades|\d+\+? ?un/i.test(i.d);const desde=/preço a partir/i.test(i.d);return `${desde?'<small>a partir de </small>':''}${brl(i.p)}${un?'<small> /un.</small>':''}`}
+function badge(i){const m=i.d.match(/a partir de (\d+) unidades/i);return m?`<span class="badge">mín. ${m[1]} un.</span>`:''}
+function card(i){const txt=`Olá! Vi no catálogo e quero: ${i.n} (${brl(i.p)}). Pode me ajudar com a personalização?`;return `<article class="card"><div class="ph" data-z="${i.id}"><img loading="lazy" src="${i.i}" alt="${esc(i.n)}" width="640" height="640"><span class="tag">${priceTag(i)}</span>${badge(i)}</div><div class="bd"><h3>${esc(i.n)}</h3><p>${esc(i.d.replace(/^Preço a partir de R\$ [\d,]+\.\s*/,''))}</p><a class="ask" href="${wa(txt)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir no WhatsApp</a></div></article>`}
+function chips(){document.getElementById('chips').innerHTML=`<button class="chip ${cat==='all'?'on':''}" data-c="all" style="--c:var(--blue)"><i></i>Tudo <small>${ITEMS.length}</small></button>`+CATS.map(([k,l,ic,c])=>`<button class="chip ${cat===k?'on':''}" data-c="${esc(k)}" style="--c:${c}"><i></i>${l} <small>${ITEMS.filter(x=>x.c===k).length}</small></button>`).join('')}
+function render(){chips();const nq=norm(q);const list=ITEMS.filter(i=>(cat==='all'||i.c===cat)&&(!nq||norm(i.n+' '+i.d+' '+i.c).includes(nq)));
+ const el=document.getElementById('list');if(!list.length){el.innerHTML='<div class="empty">Nada com esse nome por aqui. Fala com a gente no WhatsApp que a gente faz sob encomenda. 💬</div>';return}
+ el.innerHTML=CATS.filter(([k])=>list.some(i=>i.c===k)).map(([k,l,ic,c])=>{const its=list.filter(i=>i.c===k);return `<div class="sec" style="--c:${c}"><h2>${l}</h2><span>${its.length} ${its.length>1?'opções':'opção'}</span></div><div class="grid">${its.map(card).join('')}</div>`}).join('');
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'40px'});document.querySelectorAll('.card').forEach((c,n)=>{c.style.transitionDelay=(n%6)*40+'ms';io.observe(c)})}
+document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;render()});
+let t;document.getElementById('q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{q=e.target.value.trim();render()},150)});
+const z=document.getElementById('zoom');document.getElementById('list').addEventListener('click',e=>{const p=e.target.closest('[data-z]');if(!p)return;const i=ITEMS.find(x=>x.id===p.dataset.z);document.getElementById('zImg').src=i.i;document.getElementById('zT').textContent=`${i.n} · ${brl(i.p)}`;document.getElementById('zD').textContent=i.d;z.classList.add('on')});
+z.addEventListener('click',e=>{if(e.target===z||e.target.classList.contains('x'))z.classList.remove('on')});
+const p=new URLSearchParams(location.search);if(p.get('q')){q=p.get('q');document.getElementById('q').value=q}
+render();
+</script>
+</body>
+</html>
