@@ -71,8 +71,7 @@ main{padding:22px 0 120px}
 .sec:before{content:"";width:14px;height:14px;border-radius:4px;background:var(--c);transform:rotate(12deg);flex:none;align-self:center}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
 @media(min-width:720px){.grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}}
-.card{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;animation:up .45s both}
-@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 30px rgba(18,58,87,.12)}
 .ph{position:relative;aspect-ratio:1;background:#f1ece3;cursor:zoom-in}
 .ph img{width:100%;height:100%;object-fit:cover;display:block}
@@ -203,7 +202,7 @@ function chips(){document.getElementById('chips').innerHTML=`<button class="chip
 function render(){chips();const nq=norm(q);const list=ITEMS.filter(i=>(cat==='all'||i.c===cat)&&(!nq||norm(i.n+' '+i.d+' '+i.c).includes(nq)));
  const el=document.getElementById('list');if(!list.length){el.innerHTML='<div class="empty">Nada com esse nome por aqui. Fala com a gente no WhatsApp que a gente faz sob encomenda. 💬</div>';return}
  el.innerHTML=CATS.filter(([k])=>list.some(i=>i.c===k)).map(([k,l,ic,c])=>{const its=list.filter(i=>i.c===k);return `<div class="sec" style="--c:${c}"><h2>${l}</h2><span>${its.length} ${its.length>1?'opções':'opção'}</span></div><div class="grid">${its.map(card).join('')}</div>`}).join('');
- document.querySelectorAll('.card').forEach((c,n)=>{if(n<12)c.style.animationDelay=n*35+'ms';else c.style.animation='none'})}
+}
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cat=b.dataset.c;render()});
 let t;document.getElementById('q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{q=e.target.value.trim();render()},150)});
 const z=document.getElementById('zoom');document.getElementById('list').addEventListener('click',e=>{const p=e.target.closest('[data-z]');if(!p)return;const i=ITEMS.find(x=>x.id===p.dataset.z);document.getElementById('zImg').src=i.i;document.getElementById('zT').textContent=`${i.n} · ${brl(i.p)}`;document.getElementById('zD').textContent=i.d;z.classList.add('on')});
