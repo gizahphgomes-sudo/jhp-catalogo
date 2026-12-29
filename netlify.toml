@@ -1,0 +1,5 @@
+# Publicação automática do catálogo: a cada push na main, o Netlify roda o build e publica a pasta site.
+[build]
+  base = "site"
+  command = "python3 build.py"
+  publish = "."
