@@ -44,13 +44,6 @@ h1 em{font-style:italic;font-weight:600;color:var(--blue);background:linear-grad
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;position:relative}
 .pill{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;font-weight:700;color:var(--muted)}
 .pill svg{width:16px;height:16px;color:var(--blue)}
-/* natal */
-.xmas{margin:6px 0 4px;background:var(--blue);color:#fff;border-radius:20px;padding:16px 18px;display:flex;gap:14px;align-items:center;position:relative;overflow:hidden}
-.xmas:after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.08)}
-.xmas .ic{font-size:30px}
-.xmas b{font-family:Fraunces,serif;font-size:19px;display:block}
-.xmas span{opacity:.85;font-size:14px}
-.xmas button{margin-left:auto;background:var(--yellow);color:var(--ink);border:0;border-radius:999px;padding:10px 16px;font:900 14px Nunito,system-ui,sans-serif;cursor:pointer;white-space:nowrap;position:relative;z-index:1}
 /* barra */
 .bar{position:sticky;top:0;z-index:20;background:rgba(251,248,242,.93);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0}
 .search{display:flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:0 12px;transition:border-color .2s}
@@ -151,7 +144,6 @@ footer b{color:var(--blue)}
  </div>
 </header>
 
-<div class="wrap" id="xmasWrap"></div>
 
 <div class="bar" id="produtos">
  <div class="wrap">
@@ -186,15 +178,12 @@ const ITEMS=__ITEMS__;
 const PHONE='5598984539349';
 const wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const CATS=[['Kits e cestas para presentear','Kits e cestas','i-gift','var(--pink)'],['Canecas, copos e taças','Canecas e copos','i-cup','var(--sky)'],['Garrafas e térmicos','Garrafas e térmicos','i-bottle','var(--green)'],['Camisetas, fotos e Natal','Camisetas, fotos e Natal','i-shirt','var(--orange)'],['Lembrancinhas e brindes','Lembrancinhas e brindes','i-star','var(--yellow)'],['Papelaria, escritório e gravação a laser','Papelaria e laser','i-pen','#8d84b5']];
+const CATS=[['Kits e cestas para presentear','Kits e cestas','i-gift','var(--pink)'],['Canecas, copos e taças','Canecas e copos','i-cup','var(--sky)'],['Garrafas e térmicos','Garrafas e térmicos','i-bottle','var(--green)'],['Camisetas e fotos','Camisetas e fotos','i-shirt','var(--orange)'],['Lembrancinhas e brindes','Lembrancinhas e brindes','i-star','var(--yellow)'],['Papelaria, escritório e gravação a laser','Papelaria e laser','i-pen','#8d84b5']];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let cat='all',q='';
 document.getElementById('heroWa').href=document.getElementById('fab').href=wa('Olá! Vi o catálogo da JH Personalizados e quero fazer um pedido.');
 document.getElementById('customWa').href=wa('Olá! Vi o catálogo e quero um orçamento sob encomenda: ');
-// Natal até 31/12
-const now=new Date();
-if(now<new Date('2027-01-01T00:00:00-03:00')){const n=ITEMS.filter(i=>/natal|panetone|chocottone/i.test(i.n+i.d)).length;document.getElementById('xmasWrap').innerHTML=`<div class="xmas"><span class="ic">🎄</span><div><b>Presentes de Natal</b><span>${n} opções com caneca, panetone e chocolate</span></div><button id="xm">Ver Natal</button></div>`;document.getElementById('xm').onclick=()=>{document.getElementById('q').value='natal';q='natal';cat='all';render();document.getElementById('produtos').scrollIntoView()}}
 function priceTag(i){const un=/a partir de \d+ unidades|\d+\+? ?un/i.test(i.d);const desde=/preço a partir/i.test(i.d);return `${desde?'<small>a partir de </small>':''}${brl(i.p)}${un?'<small> /un.</small>':''}`}
 function badge(i){const m=i.d.match(/a partir de (\d+) unidades/i);return m?`<span class="badge">mín. ${m[1]} un.</span>`:''}
 function card(i){const txt=`Olá! Vi no catálogo e quero: ${i.n} (${brl(i.p)}). Pode me ajudar com a personalização?`;return `<article class="card"><div class="ph" data-z="${i.id}"><img loading="lazy" src="${i.i}" alt="${esc(i.n)}" width="640" height="640"><span class="tag">${priceTag(i)}</span>${badge(i)}</div><div class="bd"><h3>${esc(i.n)}</h3><p>${esc(i.d.replace(/^Preço a partir de R\$ [\d,]+\.\s*/,''))}</p><a class="ask" href="${wa(txt)}" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir no WhatsApp</a></div></article>`}
